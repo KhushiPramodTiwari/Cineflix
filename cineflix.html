@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CineFlix</title>
+  <link rel="stylesheet" href="cineflix.css" />
+  
+
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="#" class="nav-logo" style="text-decoration:none;font-size:28px;font-weight:900;letter-spacing:-1px;color:#e50914;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">Cineflix</a>
+  <ul class="nav-links">
+    <li><a href="#" style="color:#fff;font-weight:600">Home</a></li>
+    <li><a href="#">TV Shows</a></li>
+    <li><a href="#">Movies</a></li>
+    <li><a href="#">New &amp; Popular</a></li>
+    <li><a href="#">My List</a></li>
+    <li><a href="#">Browse by Languages</a></li>
+  </ul>
+  <div class="nav-right">
+    <svg class="nav-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    <svg class="nav-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+    <div class="nav-avatar"></div>
+    <span class="nav-caret">▼</span>
+  </div>
+</nav>
+
+<section class="hero" id="hero">
+  <div class="hero-content" id="heroContent">
+    <div class="hero-badge">🔴 Trending Now</div>
+    <h1 class="hero-title" id="heroTitle"></h1>
+    <div class="hero-meta" id="heroMeta"></div>
+    <p class="hero-desc" id="heroDesc"></p>
+    <div class="hero-btns" id="heroBtns"></div>
+  </div>
+  <div class="hero-dots" id="heroDots"></div>
+  <div class="hero-gradient-bottom"></div>
+</section>
+
+<div class="genre-pills">
+  <div class="genre-pill active">All</div>
+  <div class="genre-pill">Action</div>
+  <div class="genre-pill">Comedy</div>
+  <div class="genre-pill">Drama</div>
+  <div class="genre-pill">Horror</div>
+  <div class="genre-pill">Sci-Fi</div>
+  <div class="genre-pill">Romance</div>
+  <div class="genre-pill">Thriller</div>
+  <div class="genre-pill">Animation</div>
+  <div class="genre-pill">Documentary</div>
+  <div class="genre-pill">Crime</div>
+  <div class="genre-pill">Fantasy</div>
+</div>
+
+<div class="rows-section" id="rows"></div>
+
+<footer>
+  <div class="footer-social">
+    <a href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.94C18.88 4 12 4 12 4s-6.88 0-8.6.48a2.78 2.78 0 0 0-1.94 1.94A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.94 1.94C5.12 20 12 20 12 20s6.88 0 8.6-.48a2.78 2.78 0 0 0 1.94-1.94A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#181818"/></svg></a>
+  </div>
+  <div class="footer-links">
+    <a href="#">Audio Description</a><a href="#">Help Center</a>
+    <a href="#">Gift Cards</a><a href="#">Media Center</a>
+    <a href="#">Investor Relations</a><a href="#">Jobs</a>
+    <a href="#">Terms of Use</a><a href="#">Privacy</a>
+    <a href="#">Legal Notices</a><a href="#">Cookie Preferences</a>
+    <a href="#">Corporate Information</a><a href="#">Contact Us</a>
+  </div>
+  <div class="footer-lang">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    English
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+  </div>
+  <p class="footer-copy">© 2024–2026 Miam, Inc. (This is a UI clone for demo purposes only.)</p>
+</footer>
+
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOut(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="modal-hero">
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-hero-gradient"></div>
+      <div class="modal-hero-content">
+        <div class="modal-title" id="modalTitle"></div>
+        <div class="modal-btns">
+          <button class="btn btn-play" onclick="showToast('▶ Playing...')">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>Play
+          </button>
+          <button class="btn btn-info" style="font-size:13px" onclick="showToast('✓ Added to My List')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>My List
+          </button>
+          <button class="btn btn-info" style="font-size:13px" onclick="showToast('👍 Rated!')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+      <div class="modal-info" id="modalInfo"></div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="cineflix.js"></script>
+</body>
+</html>
